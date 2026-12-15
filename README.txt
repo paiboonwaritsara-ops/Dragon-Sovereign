@@ -1,2 +1,2 @@
-v0.1.7 Atlas Geometry Revision
-Replace index.html and README.txt. Hand-drawn approximate geography, recalculated 28 province cells, improved scrolling and select. Not canon-verified. Browser testing pending.
+v0.1.8 Reference Atlas Audit
+Upload index.html and README.txt to repository root. Fix island geometry mismatch and add reference links. Geography remains approximate; no source coordinate verification or browser test.
