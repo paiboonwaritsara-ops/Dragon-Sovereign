@@ -1,4 +1,4 @@
-DRAGON SOVEREIGN v0.1.0
-Upload index.html to the root of a new GitHub repository. Enable Pages from main / root.
-Prototype: schematic Westeros, 11 selectable areas, political/terrain-color views, zoom 1–4x. No combat, characters, saves or AI yet. Terrain view is only a color placeholder. Geography is approximate. Private fan prototype; rights review required before public distribution.
-Reference: https://awoiaf.westeros.org/index.php/Maps
+DRAGON SOVEREIGN v0.1.1
+Replace index.html and README.txt in repository root.
+28 locations, search, zoom 1–10x. Schematic map and preliminary house data; not verified canon coordinates. No war simulation yet.
+Commit: v0.1.1 - Westeros Atlas and Settlement Search
