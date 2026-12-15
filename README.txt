@@ -1,1 +1,4 @@
-v0.1.10b Canvas 2D experimental renderer. Upload both files. SVG retained only as hidden source for cached raster and hit geometry. Test on iPad; no FPS guarantee. Backup v0.1.10a first.
+v0.1.10c Canvas Viewport Fix
+Upload index.html and README.txt over previous files.
+Full canvas clipping and label culling; minimap reflects visible world intersection.
+Test zoom, pan, selection and minimap on iPad.
