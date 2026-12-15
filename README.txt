@@ -1,3 +1,1 @@
-v0.1.10 Smooth Map Engine
-Replace index.html and README.txt.
-Camera updates via requestAnimationFrame; persistent minimap; anchored pinch; label collision approximation; fixed screen-size city icons. Existing geography unchanged. iPad testing required.
+v0.1.10b Canvas 2D experimental renderer. Upload both files. SVG retained only as hidden source for cached raster and hit geometry. Test on iPad; no FPS guarantee. Backup v0.1.10a first.
