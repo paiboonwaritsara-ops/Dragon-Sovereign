@@ -1,3 +1,2 @@
-v0.1.6
-Replace index.html and README.txt.
-Coastline is artistic refinement, not canonical reconstruction. Province boundaries remain approximate and clipped; new coastal strips may be region-only. Abstract heraldry, not authentic sigils. Pan, pinch, minimap, collapsible panel.
+v0.1.7 Atlas Geometry Revision
+Replace index.html and README.txt. Hand-drawn approximate geography, recalculated 28 province cells, improved scrolling and select. Not canon-verified. Browser testing pending.
