@@ -1,2 +1,3 @@
-v0.1.9 Cartographic Rebuild
-Replace index.html and README.txt. Hand-digitized approximate geography from user reference. 28 settlements and simulated provinces retained. Not canonical boundaries. Browser testing pending.
+v0.1.10 Smooth Map Engine
+Replace index.html and README.txt.
+Camera updates via requestAnimationFrame; persistent minimap; anchored pinch; label collision approximation; fixed screen-size city icons. Existing geography unchanged. iPad testing required.
